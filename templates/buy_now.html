@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Buy Now</title>
+</head>
+<body>
+
+<div class="container">
+    <h2>Delivery Address</h2>
+
+    <form method="POST" action="/buy_now">
+        <input type="text" name="name" placeholder="Full Name" required>
+
+        <input type="tel" name="phone" placeholder="Phone Number" required>
+
+        <textarea name="address" placeholder="Full Address" rows="4" required></textarea>
+
+        <input type="text" name="pincode" placeholder="Pincode" required>
+
+        <button type="submit">Place Order</button>
+    </form>
+</div>
+
+</body>
+</html>

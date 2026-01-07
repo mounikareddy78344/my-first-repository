@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css')}}">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Raleway:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    {% include 'nav.html' %}
+
+        <section class="hero">
+            <div class="hero-content">
+                <h1>Store of Bouquet.</h1>
+                <h3>Flowers make a person to be happy </h3>
+                <p>PA bouquet of flowers can inspire lines about beauty, love, hope, and nature's joy, like "Flowers always make people better, happier, and more helpful" (Luther Burbank) or "Where flowers bloom, so does hope" (Lady Bird Johnson). You can use phrases such as "Sending you a virtual garden of good wishes" or "May your day bloom with happiness" to express joy, or romantic lines like "My love for you blossoms every day</p>
+
+            
+            </div>
+            
+            <div class="image">
+            <img src="{{ url_for('static', filename='images/img.jpg') }}" alt="Bouquet.">
+            </div>
+        </section>
+        <footer> <p>&copy; 2025 Bouquet.. All rights reserved.</p> </footer>
+</body>
+</html>

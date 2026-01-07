@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+{% block title %}Wishlist{% endblock %}
+{% include "nav.html "%}
+{% block content %}
+<div class="cart-container">
+    <h1>❤️ My Wishlist</h1>
+
+    {% if wishlist_items|length == 0 %}
+        <p>Your wishlist is empty.</p>
+    {% else %}
+        <ul>
+            {% for item in wishlist_items %}
+            <li class="cart-item">
+                <img src="{{ item.image }}" alt="{{ item.name }}" width="100">
+
+                <div class="item-info">
+                    <strong>{{ item.name }}</strong><br>
+                    ₹{{ item.price }}
+                </div>
+
+                
+                <form action="{{ url_for('remove_from_heart') }}" method="POST">
+                    <input type="hidden" name="heart_id" value="{{ item.heart_id }}">
+                    <button type="submit" class="btn-remove">Remove</button>
+                </form>
+            </li>
+            {% endfor %}
+        </ul>
+    {% endif %}
+</div>
+{% endblock %}
